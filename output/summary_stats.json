@@ -1,0 +1,31 @@
+{
+  "total_customers": 7043,
+  "churn_rate_pct": 26.5,
+  "at_risk_count": 2079,
+  "avg_monthly_charges": 64.76,
+  "revenue_at_risk": 151460.65,
+  "churn_by_contract": {
+    "Month-to-month": 45.8,
+    "One year": 10.7,
+    "Two year": 2.5
+  },
+  "churn_by_tenure_band": {
+    "0-12m": 47.4,
+    "13-24m": 28.7,
+    "25-48m": 20.4,
+    "49-72m": 9.5
+  },
+  "churn_by_internet_service": {
+    "Cable": 25.7,
+    "DSL": 18.6,
+    "Fiber optic": 40.7,
+    "No": 7.4
+  },
+  "top_churn_drivers": [
+    "Month-to-month contract",
+    "Fiber optic internet",
+    "No tech support",
+    "High monthly charges",
+    "Low tenure (< 12 months)"
+  ]
+}
